@@ -1,0 +1,40 @@
+# Dependências
+/node_modules
+/vendor
+
+# Build do Vite / assets gerados
+/public/build
+/public/hot
+/public/storage
+
+# Variáveis de ambiente (nunca subir credenciais)
+.env
+.env.backup
+.env.production
+.env.*.local
+
+# Storage e cache do Laravel
+/storage/*.key
+/storage/pail
+/bootstrap/cache/*.php
+.phpunit.cache
+.phpunit.result.cache
+
+# Ferramentas e logs
+/auth.json
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+*.log
+
+# Editores e IDEs
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
