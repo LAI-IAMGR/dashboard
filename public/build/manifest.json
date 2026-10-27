@@ -1,17 +1,41 @@
 {
-  "resources/js/app.js": {
-    "file": "assets/app-BvRk9kiK.js",
+  "node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff": {
+    "file": "icons/bootstrap-icons.woff",
+    "src": "node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff"
+  },
+  "node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff2": {
+    "file": "icons/bootstrap-icons.woff2",
+    "src": "node_modules/bootstrap-icons/font/fonts/bootstrap-icons.woff2"
+  },
+  "resources/css/app.css": {
+    "file": "css/app.min.css",
     "name": "app",
-    "src": "resources/js/app.js",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/css/app.css",
     "isEntry": true
   },
+  "resources/js/app.js": {
+    "file": "js/app3.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "css": [
+      "css/app3.min.css"
+    ]
+  },
   "resources/sass/app.scss": {
-    "file": "assets/app-CLGcoBhR.css",
+    "file": "css/app2.min.css",
     "name": "app",
     "names": [
       "app.css"
     ],
     "src": "resources/sass/app.scss",
-    "isEntry": true
+    "isEntry": true,
+    "assets": [
+      "icons/bootstrap-icons.woff2",
+      "icons/bootstrap-icons.woff"
+    ]
   }
 }

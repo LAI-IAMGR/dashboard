@@ -6,3 +6,17 @@
 
 // Bootstrap
 @import 'bootstrap/scss/bootstrap';
+
+// Ícones
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+// Sidebar
+@include media-breakpoint-up(lg) {
+    .sidebar {
+        position: sticky;
+        top: 0;
+        width: 280px;
+        height: 100vh;
+        flex-shrink: 0;
+    }
+}

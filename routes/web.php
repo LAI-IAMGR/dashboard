@@ -1,11 +1,7 @@
 <?php
 
+use App\Http\Livewire\Dashboard\Home;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
-});
-
-Auth::routes();
-
-Route::get('/home', [App\Http\Controllers\HomeController::class, 'index'])->name('home');
+Route::get('/', Home::class)->name('home');
+Route::get('/home', Home::class);
