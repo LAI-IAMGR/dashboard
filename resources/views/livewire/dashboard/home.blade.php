@@ -39,9 +39,11 @@
         <h1>Mapa:</h1>
         <select class="form-select mb-3" aria-label="Selecione uma estrada">
             <option selected>Selecione uma estrada</option>
-            <option value="1">A23</option>
-            <option value="2">A1</option>
-            <option value="3">IC8</option>
+            @forelse($roads as $road)
+                <option value="{{ $road }}">{{ $road }}</option>
+            @empty
+                <option value="">Nenhuma estrada encontrada</option>
+            @endforelse
         </select>
         <div wire:ignore>
             <div id="busca" style="margin-bottom: 8px;"></div>
