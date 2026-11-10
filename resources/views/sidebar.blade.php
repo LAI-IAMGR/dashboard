@@ -19,12 +19,12 @@
                     <i class="bi bi-house me-2"></i> Dashboard
                 </a>
             </li>
-            {{-- <li>
-                <a href="#" class="nav-link text-white">
-                    <i class="bi bi-speedometer2 me-2"></i> Dashboard
+            <li>
+                <a href="{{ route('sessoes') }}" class="nav-link {{ request()->routeIs('sessoes') ? 'active' : 'text-white' }}">
+                    <i class="bi bi-speedometer2 me-2"></i> Sessões
                 </a>
             </li>
-            <li>
+            {{-- <li>
                 <a href="#" class="nav-link text-white">
                     <i class="bi bi-table me-2"></i> Orders
                 </a>
