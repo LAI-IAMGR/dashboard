@@ -255,3 +255,8 @@ DOCKER_API_ENDPOINT=https://api.exemplo.pt docker compose up -d             # AP
 ```
 
 
+
+**Docker: `exec /usr/local/bin/entrypoint: no such file or directory` (normalmente no Windows)**
+O Git no Windows fez checkout do `docker/entrypoint.sh` com fins de linha `CRLF`. O `Dockerfile` já os limpa e o
+`.gitattributes` obriga os `.sh` a LF, por isso basta fazer `git pull` e reconstruir:
+`docker compose build --no-cache && docker compose up -d`.

@@ -68,7 +68,8 @@ ENV APP_ENV=production \
     QUEUE_CONNECTION=sync
 
 COPY docker/entrypoint.sh /usr/local/bin/entrypoint
-RUN chmod +x /usr/local/bin/entrypoint
+# tira os \r: no Windows o Git pode fazer checkout do script com CRLF, e o Linux não encontra o "/bin/sh\r"
+RUN sed -i 's/\r$//' /usr/local/bin/entrypoint && chmod +x /usr/local/bin/entrypoint
 
 EXPOSE 80
 ENTRYPOINT ["entrypoint"]
