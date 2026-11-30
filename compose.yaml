@@ -1,0 +1,22 @@
+services:
+  dashboard:
+    build:
+      context: .
+      args:
+        VITE_GOOGLE_MAPS_KEY: ${VITE_GOOGLE_MAPS_KEY}
+    image: iamgr-dashboard
+    env_file: .env
+    environment:
+      API_ENDPOINT: ${DOCKER_API_ENDPOINT:-http://host.docker.internal:8000}
+      APP_ENV: production
+      APP_DEBUG: "false"
+      APP_URL: http://localhost:8080
+      SESSION_DRIVER: file
+      CACHE_STORE: file
+      QUEUE_CONNECTION: sync
+      LOG_CHANNEL: stderr
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "8080:80"
+    restart: unless-stopped

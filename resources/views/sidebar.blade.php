@@ -24,6 +24,11 @@
                     <i class="bi bi-speedometer2 me-2"></i> Sessões
                 </a>
             </li>
+            <li>
+                <a href="{{ route('comparar') }}" class="nav-link {{ request()->routeIs('comparar') ? 'active' : 'text-white' }}">
+                    <i class="bi bi-calendar-range me-2"></i> Comparar dias
+                </a>
+            </li>
             {{-- <li>
                 <a href="#" class="nav-link text-white">
                     <i class="bi bi-table me-2"></i> Orders

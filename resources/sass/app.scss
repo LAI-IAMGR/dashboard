@@ -10,6 +10,49 @@
 // Ícones
 @import 'bootstrap-icons/font/bootstrap-icons.css';
 
+// Cartões de indicadores
+.kpi-card {
+    border: 0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .08);
+
+    .kpi-icone {
+        width: 48px;
+        height: 48px;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.4rem;
+        flex-shrink: 0;
+    }
+
+    .kpi-valor {
+        font-size: 1.6rem;
+        font-weight: 700;
+        line-height: 1.1;
+    }
+}
+
+.card-painel {
+    border: 0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .08);
+
+    > .card-header {
+        background: transparent;
+        font-weight: 700;
+        border-bottom: 1px solid $gray-200;
+    }
+}
+
+.legenda-ponto {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 4px;
+    vertical-align: middle;
+}
+
 // Sidebar
 @include media-breakpoint-up(lg) {
     .sidebar {

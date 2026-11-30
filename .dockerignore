@@ -1,0 +1,27 @@
+# dependências e builds: são instaladas / geradas dentro da imagem
+node_modules
+vendor
+public/build
+public/hot
+public/storage
+
+# segredos: as variáveis chegam ao contentor pelo --env-file / compose.yaml
+.env
+.env.*
+!.env.example
+
+# ficheiros gerados em runtime
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+bootstrap/cache/*.php
+
+.git
+.idea
+.vscode
+.claude
+.DS_Store
+**/.DS_Store
+Dockerfile
+compose.yaml

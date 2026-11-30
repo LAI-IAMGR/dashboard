@@ -22,6 +22,11 @@ return [
         'key' => env('RESEND_API_KEY'),
     ],
 
+    // API IAMGR (../api), de onde vêm as estradas e as sessões
+    'iamgr' => [
+        'url' => rtrim((string) env('API_ENDPOINT', 'http://127.0.0.1:8000'), '/'),
+    ],
+
     'ses' => [
         'key' => env('AWS_ACCESS_KEY_ID'),
         'secret' => env('AWS_SECRET_ACCESS_KEY'),
